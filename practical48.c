@@ -26,15 +26,17 @@ Explanation:
 + is higher than <<: (5 + 3) << 2 = 8 × 4 = 32.
 & is higher than |: 5 | (3 & 2) = 5 | 2 = 0101 | 0010 = 0111 = 7.
 - is higher than >>: (5 − 3) >> 1 = 2 >> 1 = 1.*/
- #include <stdio.h>
+#include <stdio.h>
+
 int main() {
     int a, b, c;
-   
-    scanf("%d %d %d", &a, &b, &c)
-   
+
+    scanf("%d %d %d", &a, &b, &c);
+    // operator precedence
     printf("%d\n", a + b * c);
     printf("%d\n", a + b << c);
     printf("%d\n", a | b & c);
     printf("%d\n", a - b >> 1);
+
     return 0;
 }
